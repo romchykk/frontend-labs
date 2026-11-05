@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Лабораторна робота №5: події та регулярні вирази в JavaScript">
+  <meta name="keywords" content="JavaScript, події, регулярні вирази, валідація форми">
+  
+  <title>Михаць Р.А., група ІО-44, ЛР №5, варіант 7</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Лабораторна робота №5</h1>
+    <p>JavaScript. Події. Регулярні вирази. Варіант 7 (номер у списку — 97)</p>
+  </header>
+
+  <main>
+    <!-- ===== Завдання 1 ===== -->
+    <section>
+      <h2>Завдання 1. Валідація форми</h2>
+      <p class="hint">Рядки табл. 2 для варіанта 7: 1, 2, 4, 6, 8</p>
+
+      <form id="studentForm" novalidate>
+        <div class="row" data-field="pib">
+          <label for="pib">ПІБ</label>
+          <input id="pib" type="text" placeholder="Шевченко Т.Г.">
+          <span class="format">ТТТТТТ Т.Т.</span>
+        </div>
+
+        <div class="row" data-field="variant">
+          <label for="variant">Варіант</label>
+          <input id="variant" type="text" placeholder="07">
+          <span class="format">ЧЧ</span>
+        </div>
+
+        <div class="row" data-field="phone">
+          <label for="phone">Телефон</label>
+          <input id="phone" type="text" placeholder="(067)-123-45-67">
+          <span class="format">(ЧЧЧ)-ЧЧЧ-ЧЧ-ЧЧ</span>
+        </div>
+
+        <div class="row" data-field="faculty">
+          <label for="faculty">Факультет</label>
+          <input id="faculty" type="text" placeholder="ФІОТ">
+          <span class="format">ТТТТ</span>
+        </div>
+
+        <div class="row" data-field="address">
+          <label for="address">Адреса</label>
+          <input id="address" type="text" placeholder="м. Київ">
+          <span class="format">м. ЧЧЧЧЧЧ</span>
+        </div>
+
+        <button type="submit">Перевірити й показати</button>
+        <p id="formMessage" role="status"></p>
+      </form>
+    </section>
+
+    <!-- ===== Завдання 2 ===== -->
+    <section>
+      <h2>Завдання 2. Таблиця 6×6</h2>
+      <p class="hint">
+        Активна клітинка - 7. Наведення: випадковий колір. Click: колір з палітри.
+        DblClick: рядки, починаючи з обраного, через один.
+      </p>
+
+      <label class="palette">
+        Колір з палітри
+        <input id="palette" type="color" value="#2f6fde">
+      </label>
+
+      <table id="grid"></table>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
