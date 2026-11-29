@@ -1,0 +1,88 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 20px;
+    line-height: 1.6;
+}
+
+.indent {
+    display: inline-block;
+    padding-left: 40px;
+}
+
+/* ===== Завдання 1: класи для зміни кольору ===== */
+#target-element-1,
+.target-element-2 {
+    cursor: pointer;
+}
+
+.color-state-1 {
+    background-color: #0d47a1; /* Темно-синій */
+    color: #ffffff;
+}
+
+.color-state-2 {
+    background-color: #2e7d32; /* Темно-зелений */
+    color: #ffffff;
+}
+
+#image-container {
+    display: inline-block;
+    padding: 6px;
+    min-height: 20px;
+    min-width: 100px;
+}
+
+#controls {
+    margin-top: 15px;
+}
+
+#controls button {
+    padding: 8px 16px;
+    margin-right: 8px;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+hr {
+    margin: 40px 0;
+}
+
+/* ===== Завдання 2: галерея товарів ===== */
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+    gap: 24px;
+    max-width: 800px;
+}
+
+.goods-card {
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    padding: 16px;
+    text-align: center;
+    transition: box-shadow 0.2s;
+}
+
+.goods-card:hover {
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.goods-image {
+    width: 150px;
+    height: 150px;
+    object-fit: contain;
+}
+
+.goods-name {
+    margin: 10px 0 4px;
+    color: #1e88e5;
+    font-size: 18px;
+    border-left: 4px solid #1e88e5;
+    display: inline-block;
+    padding-left: 8px;
+}
+
+.goods-price {
+    margin: 0;
+    font-weight: bold;
+}
