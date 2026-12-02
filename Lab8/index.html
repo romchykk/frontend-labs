@@ -1,0 +1,452 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="EduStep — онлайн-освіта: курси, тренери, події. ЛР №8, варіант 7.">
+  <title>EduStep | Онлайн-освіта</title>
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body id="top">
+
+  <!-- ============ ШАПКА ============ -->
+  <header class="header">
+    <div class="container header__inner">
+      <a href="#" class="logo">
+        <span class="logo__icon">E</span>
+        <span class="logo__text">edustep</span>
+      </a>
+
+      <input type="checkbox" id="menu-toggle" class="menu-toggle">
+      <label for="menu-toggle" class="burger" aria-label="Меню">
+        <span></span><span></span><span></span>
+      </label>
+
+      <nav class="nav">
+        <ul class="nav__list">
+          <li><a href="#top" class="nav__link nav__link--active">Головна</a></li>
+          <li><a href="#features" class="nav__link">Про нас</a></li>
+          <li class="nav__item--dropdown">
+            <a href="#courses" class="nav__link">Сторінки <span class="nav__arrow">▾</span></a>
+            <ul class="dropdown">
+              <li><a href="#courses" class="dropdown__link">Курси</a></li>
+              <li><a href="#register" class="dropdown__link">Реєстрація</a></li>
+              <li><a href="#trainers" class="dropdown__link">Викладачі</a></li>
+              <li><a href="#events" class="dropdown__link">Події</a></li>
+            </ul>
+          </li>
+          <li class="nav__item--dropdown">
+            <a href="#events" class="nav__link">Блог <span class="nav__arrow">▾</span></a>
+            <ul class="dropdown dropdown--right">
+              <li><a href="#" class="dropdown__link" data-dialog="event-1">Перший сайт за один день</a></li>
+              <li><a href="#" class="dropdown__link" data-dialog="event-2">Як стати QA-інженером</a></li>
+            </ul>
+          </li>
+          <li><a href="#footer" class="nav__link">Контакти</a></li>
+          <li>
+            <button type="button" class="nav__search" id="search-btn" aria-label="Пошук">
+              <svg viewBox="0 0 24 24" width="16" height="16"><circle cx="10" cy="10" r="7" fill="none" stroke="currentColor" stroke-width="2"/><path d="M15 15l6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+            </button>
+          </li>
+        </ul>
+      </nav>
+    </div>
+    <div class="search" id="search">
+      <div class="container search__inner">
+        <input type="search" id="search-input" placeholder="Пошук курсу: наприклад, дизайн">
+        <span class="search__result" id="search-result"></span>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- ============ ГОЛОВНИЙ БАНЕР ============ -->
+    <section class="hero">
+      <div class="container hero__content">
+        <p class="hero__subtitle">Найкращий сервіс онлайн-освіти у світі</p>
+        <h1 class="hero__title">На крок попереду цього сезону</h1>
+        <div class="hero__buttons">
+          <a href="#features" class="btn btn--dark">Дізнатися більше</a>
+          <a href="#courses" class="btn btn--yellow">Усі курси</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ ПЕРЕВАГИ ============ -->
+    <section class="section" id="features">
+      <div class="container">
+        <div class="section__head">
+          <h2 class="section__title">Наші переваги</h2>
+          <p class="section__text">Усе, що потрібно для навчання, — в одному місці</p>
+        </div>
+
+        <div class="features">
+          <article class="feature">
+            <svg class="feature__icon" viewBox="0 0 48 48"><path d="M24 8L4 18l20 10 20-10z" fill="#0b2a5b"/><path d="M12 23v9c0 3 6 6 12 6s12-3 12-6v-9l-12 6z" fill="#0b2a5b" opacity=".75"/><path d="M42 19v12" stroke="#f9b233" stroke-width="3" stroke-linecap="round"/></svg>
+            <h3 class="feature__title">Стипендії</h3>
+            <p class="feature__text">Кращі студенти щосеместру отримують грант на безкоштовне навчання.</p>
+          </article>
+          <article class="feature">
+            <svg class="feature__icon" viewBox="0 0 48 48"><rect x="6" y="10" width="36" height="24" rx="3" fill="none" stroke="#0b2a5b" stroke-width="3"/><path d="M2 38h44" stroke="#0b2a5b" stroke-width="3" stroke-linecap="round"/><path d="M20 17l9 5-9 5z" fill="#f9b233"/></svg>
+            <h3 class="feature__title">Онлайн-курси</h3>
+            <p class="feature__text">Навчайтеся у власному темпі: відеоуроки доступні цілодобово.</p>
+          </article>
+          <article class="feature">
+            <svg class="feature__icon" viewBox="0 0 48 48"><rect x="10" y="4" width="28" height="34" rx="2" fill="none" stroke="#0b2a5b" stroke-width="3"/><path d="M16 13h16M16 20h16M16 27h9" stroke="#0b2a5b" stroke-width="3" stroke-linecap="round"/><circle cx="34" cy="36" r="7" fill="#f9b233"/><path d="M30 41l-2 6 6-3 6 3-2-6" fill="#f9b233"/></svg>
+            <h3 class="feature__title">Міжнародні сертифікати</h3>
+            <p class="feature__text">Після завершення курсу ви отримуєте сертифікат, визнаний роботодавцями.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ ПОПУЛЯРНІ КУРСИ ============ -->
+    <section class="section section--light" id="courses">
+      <div class="container">
+        <div class="section__head">
+          <h2 class="section__title">Популярні курси</h2>
+          <p class="section__text">Найбільше студентів обирають саме ці програми</p>
+        </div>
+
+        <div class="courses">
+          <article class="course" data-search="дизайн продукту figma ux">
+            <div class="course__image">
+              <img loading="lazy" src="img/course-design.svg" alt="Курс дизайну продукту">
+              <span class="course__price">$25</span>
+            </div>
+            <div class="course__body">
+              <span class="course__tag">Дизайн</span>
+              <h3 class="course__title"><a href="#" data-dialog="course-1">Дизайн продукту</a></h3>
+              <p class="course__text">Від ідеї до прототипу: дослідження користувачів, вайрфрейми та Figma.</p>
+            </div>
+            <div class="course__footer">
+              <div class="course__author">
+                <img loading="lazy" src="img/avatar-1.svg" alt="Автор курсу">
+                <span>Олена Коваль</span>
+              </div>
+              <div class="course__meta">
+                <span>👤 25</span>
+                <span>♡ 35</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="course" data-search="соціальні мережі smm маркетинг instagram tiktok">
+            <div class="course__image">
+              <img loading="lazy" src="img/course-smm.svg" alt="Курс SMM">
+              <span class="course__price">$25</span>
+            </div>
+            <div class="course__body">
+              <span class="course__tag">Маркетинг</span>
+              <h3 class="course__title"><a href="#" data-dialog="course-2">Соціальні мережі</a></h3>
+              <p class="course__text">Стратегія контенту, реклама та аналітика для Instagram і TikTok.</p>
+            </div>
+            <div class="course__footer">
+              <div class="course__author">
+                <img loading="lazy" src="img/avatar-2.svg" alt="Автор курсу">
+                <span>Андрій Мельник</span>
+              </div>
+              <div class="course__meta">
+                <span>👤 18</span>
+                <span>♡ 42</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="course" data-search="комп'ютерна інженерія еом мікроконтролери">
+            <div class="course__image">
+              <img loading="lazy" src="img/course-engineering.svg" alt="Курс комп'ютерної інженерії">
+              <span class="course__price">$30</span>
+            </div>
+            <div class="course__body">
+              <span class="course__tag">Інженерія</span>
+              <h3 class="course__title"><a href="#" data-dialog="course-3">Комп'ютерна інженерія</a></h3>
+              <p class="course__text">Архітектура ЕОМ, мікроконтролери та основи вбудованих систем.</p>
+            </div>
+            <div class="course__footer">
+              <div class="course__author">
+                <img loading="lazy" src="img/avatar-3.svg" alt="Автор курсу">
+                <span>Ірина Бойко</span>
+              </div>
+              <div class="course__meta">
+                <span>👤 31</span>
+                <span>♡ 27</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ РЕЄСТРАЦІЯ ============ -->
+    <section class="register" id="register">
+      <div class="container register__inner">
+        <div class="register__info">
+          <h2 class="register__title">Реєструйтеся зараз</h2>
+          <p class="register__text">
+            До старту нового набору залишилось зовсім небагато. Встигніть зареєструватися
+            та отримати перший місяць навчання безкоштовно.
+          </p>
+          <div class="countdown" id="countdown">
+            <div class="countdown__item"><span id="cd-days">150</span><small>днів</small></div>
+            <div class="countdown__item"><span id="cd-hours">23</span><small>годин</small></div>
+            <div class="countdown__item"><span id="cd-mins">47</span><small>хвилин</small></div>
+            <div class="countdown__item"><span id="cd-secs">59</span><small>секунд</small></div>
+          </div>
+        </div>
+
+        <form class="register__form" id="register-form">
+          <h3 class="register__form-title">Безкоштовний курс</h3>
+          <p class="register__form-text">Перший місяць — у подарунок</p>
+          <input type="text" name="name" placeholder="Ваше ім'я" minlength="2" required>
+          <input type="tel" name="phone" placeholder="+380 67 123 45 67" pattern="[0-9+ ]{10,}" title="Цифри, пробіли та +, щонайменше 10 символів" required>
+          <input type="email" name="email" placeholder="Електронна пошта" required>
+          <select name="course" required>
+            <option value="">Оберіть курс</option>
+            <option>Дизайн продукту</option>
+            <option>Соціальні мережі</option>
+            <option>Комп'ютерна інженерія</option>
+          </select>
+          <button type="submit" class="btn btn--yellow btn--full">Надіслати</button>
+          <p class="register__message" id="form-message"></p>
+        </form>
+      </div>
+    </section>
+
+    <!-- ============ ТРЕНЕРИ ============ -->
+    <section class="section" id="trainers">
+      <div class="container">
+        <div class="section__head">
+          <h2 class="section__title">Наші викладачі</h2>
+          <p class="section__text">Практики з досвідом роботи у провідних IT-компаніях</p>
+        </div>
+
+        <div class="trainers">
+          <article class="trainer">
+            <img loading="lazy" class="trainer__photo" src="img/trainer-1.svg" alt="Максим Литвин">
+            <div class="trainer__body">
+              <h3 class="trainer__name">Максим Литвин</h3>
+              <p class="trainer__role">UI/UX дизайнер</p>
+              <p class="trainer__text">10 років проєктує інтерфейси для мобільних застосунків.</p>
+              <div class="socials">
+                <a href="https://www.facebook.com" target="_blank" rel="noopener" aria-label="Facebook">f</a><a href="https://x.com" target="_blank" rel="noopener" aria-label="X">x</a><a href="https://www.linkedin.com" target="_blank" rel="noopener" aria-label="LinkedIn">in</a><a href="https://github.com" target="_blank" rel="noopener" aria-label="GitHub">gh</a>
+              </div>
+            </div>
+          </article>
+          <article class="trainer">
+            <img loading="lazy" class="trainer__photo" src="img/trainer-2.svg" alt="Дмитро Савчук">
+            <div class="trainer__body">
+              <h3 class="trainer__name">Дмитро Савчук</h3>
+              <p class="trainer__role">Frontend-розробник</p>
+              <p class="trainer__text">Викладає HTML, CSS, JavaScript та React з нуля до проєкту.</p>
+              <div class="socials">
+                <a href="https://www.facebook.com" target="_blank" rel="noopener" aria-label="Facebook">f</a><a href="https://x.com" target="_blank" rel="noopener" aria-label="X">x</a><a href="https://www.linkedin.com" target="_blank" rel="noopener" aria-label="LinkedIn">in</a><a href="https://github.com" target="_blank" rel="noopener" aria-label="GitHub">gh</a>
+              </div>
+            </div>
+          </article>
+          <article class="trainer">
+            <img loading="lazy" class="trainer__photo" src="img/trainer-3.svg" alt="Ігор Ткаченко">
+            <div class="trainer__body">
+              <h3 class="trainer__name">Ігор Ткаченко</h3>
+              <p class="trainer__role">QA-інженер</p>
+              <p class="trainer__text">Розповідає про ручне та автоматизоване тестування вебзастосунків.</p>
+              <div class="socials">
+                <a href="https://www.facebook.com" target="_blank" rel="noopener" aria-label="Facebook">f</a><a href="https://x.com" target="_blank" rel="noopener" aria-label="X">x</a><a href="https://www.linkedin.com" target="_blank" rel="noopener" aria-label="LinkedIn">in</a><a href="https://github.com" target="_blank" rel="noopener" aria-label="GitHub">gh</a>
+              </div>
+            </div>
+          </article>
+          <article class="trainer">
+            <img loading="lazy" class="trainer__photo" src="img/trainer-4.svg" alt="Олег Гнатюк">
+            <div class="trainer__body">
+              <h3 class="trainer__name">Олег Гнатюк</h3>
+              <p class="trainer__role">Інженер-системотехнік</p>
+              <p class="trainer__text">Спеціалізується на вбудованих системах і мікроконтролерах.</p>
+              <div class="socials">
+                <a href="https://www.facebook.com" target="_blank" rel="noopener" aria-label="Facebook">f</a><a href="https://x.com" target="_blank" rel="noopener" aria-label="X">x</a><a href="https://www.linkedin.com" target="_blank" rel="noopener" aria-label="LinkedIn">in</a><a href="https://github.com" target="_blank" rel="noopener" aria-label="GitHub">gh</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ ПОДІЇ ============ -->
+    <section class="events" id="events">
+      <div class="container">
+        <div class="section__head">
+          <h2 class="section__title section__title--light">Найближчі події</h2>
+          <p class="section__text section__text--light">Відкриті лекції та воркшопи для всіх охочих</p>
+        </div>
+
+        <div class="events__list">
+          <article class="event">
+            <img loading="lazy" class="event__image" src="img/event-1.svg" alt="Подія 1">
+            <div class="event__info">
+              <div class="event__meta">
+                <span class="event__date">15<small>груд</small></span>
+                <span class="event__details">🕑 12:00 – 15:00<br>📍 Київ, КПІ, корпус 18</span>
+              </div>
+              <p class="event__text">Воркшоп «Перший сайт за один день»: верстаємо лендинг разом із викладачем.</p>
+              <a href="#" class="btn btn--yellow btn--small" data-dialog="event-1">Детальніше</a>
+            </div>
+          </article>
+          <article class="event">
+            <img loading="lazy" class="event__image" src="img/event-2.svg" alt="Подія 2">
+            <div class="event__info">
+              <div class="event__meta">
+                <span class="event__date">22<small>груд</small></span>
+                <span class="event__details">🕑 18:00 – 20:00<br>📍 Онлайн, Zoom</span>
+              </div>
+              <p class="event__text">Відкрита лекція «Як стати QA-інженером»: шлях від новачка до автоматизації.</p>
+              <a href="#" class="btn btn--yellow btn--small" data-dialog="event-2">Детальніше</a>
+            </div>
+          </article>
+
+          <article class="event event--extra event--hidden">
+            <img loading="lazy" class="event__image" src="img/event-1.svg" alt="Подія 3">
+            <div class="event__info">
+              <div class="event__meta">
+                <span class="event__date">10<small>січ</small></span>
+                <span class="event__details">🕑 11:00 – 13:00<br>📍 Онлайн, Google Meet</span>
+              </div>
+              <p class="event__text">Майстер-клас «Адаптивна верстка на CSS Grid та Flexbox».</p>
+              <a href="#" class="btn btn--yellow btn--small" data-dialog="event-3">Детальніше</a>
+            </div>
+          </article>
+          <article class="event event--extra event--hidden">
+            <img loading="lazy" class="event__image" src="img/event-2.svg" alt="Подія 4">
+            <div class="event__info">
+              <div class="event__meta">
+                <span class="event__date">24<small>січ</small></span>
+                <span class="event__details">🕑 16:00 – 18:00<br>📍 Київ, КПІ, корпус 18</span>
+              </div>
+              <p class="event__text">Зустріч із випускниками: як знайти першу роботу в IT.</p>
+              <a href="#" class="btn btn--yellow btn--small" data-dialog="event-4">Детальніше</a>
+            </div>
+          </article>
+        </div>
+
+        <button type="button" class="events__all" id="events-toggle">Усі події →</button>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ ПІДВАЛ ============ -->
+  <footer class="footer" id="footer">
+    <div class="container footer__grid">
+      <div class="footer__col">
+        <a href="#top" class="logo logo--light">
+          <span class="logo__icon">E</span>
+          <span class="logo__text">edustep</span>
+        </a>
+        <p class="footer__about">Онлайн-платформа для тих, хто хоче освоїти нову професію в IT з нуля.</p>
+      </div>
+      <div class="footer__col">
+        <h4 class="footer__title">Навігація</h4>
+        <ul class="footer__list">
+          <li><a href="#features">Про нас</a></li>
+          <li><a href="#courses">Курси</a></li>
+          <li><a href="#trainers">Викладачі</a></li>
+          <li><a href="#events">Події</a></li>
+        </ul>
+      </div>
+      <div class="footer__col">
+        <h4 class="footer__title">Контакти</h4>
+        <ul class="footer__list">
+          <li>📍 м. Київ, просп. Берестейський, 37</li>
+          <li>📞 <a href="tel:+380441234567">+38 (044) 123-45-67</a></li>
+          <li>✉ <a href="mailto:info@edustep.ua">info@edustep.ua</a></li>
+        </ul>
+      </div>
+      <div class="footer__col">
+        <h4 class="footer__title">Розсилка</h4>
+        <form class="footer__subscribe" id="subscribe-form">
+          <input type="email" placeholder="Ваша пошта" required>
+          <button type="submit" class="btn btn--yellow btn--small">OK</button>
+        </form>
+        <p class="footer__note" id="subscribe-message"></p>
+      </div>
+    </div>
+    <div class="container footer__bottom">
+      <p>© 2026 EduStep. Михаць Роман, ІО-44. ЛР №8, варіант 7.</p>
+      <a href="#top" class="footer__up">Нагору ↑</a>
+    </div>
+  </footer>
+
+  <!-- Модальні вікна: тег <dialog> з HTML5. Esc і клік по фону закривають їх без JS -->
+
+  <dialog class="modal" id="course-1" closedby="any">
+    <h3 class="modal__title">Дизайн продукту</h3>
+    <p>Тривалість: 8 тижнів · Ціна: $25 · Викладач: Олена Коваль</p>
+    <ul>
+      <li>Дослідження користувачів</li>
+      <li>Вайрфрейми та прототипи у Figma</li>
+      <li>Дизайн-система та UI-кіт</li>
+    </ul>
+    <form method="dialog">
+      <button class="btn btn--yellow">Закрити</button>
+    </form>
+  </dialog>
+
+  <dialog class="modal" id="course-2" closedby="any">
+    <h3 class="modal__title">Соціальні мережі</h3>
+    <p>Тривалість: 6 тижнів · Ціна: $25 · Викладач: Андрій Мельник</p>
+    <ul>
+      <li>Контент-план і стратегія</li>
+      <li>Таргетована реклама</li>
+      <li>Аналітика та звітність</li>
+    </ul>
+    <form method="dialog">
+      <button class="btn btn--yellow">Закрити</button>
+    </form>
+  </dialog>
+
+  <dialog class="modal" id="course-3" closedby="any">
+    <h3 class="modal__title">Комп'ютерна інженерія</h3>
+    <p>Тривалість: 10 тижнів · Ціна: $30 · Викладач: Ірина Бойко</p>
+    <ul>
+      <li>Архітектура ЕОМ</li>
+      <li>Програмування мікроконтролерів</li>
+      <li>Основи вбудованих систем</li>
+    </ul>
+    <form method="dialog">
+      <button class="btn btn--yellow">Закрити</button>
+    </form>
+  </dialog>
+
+  <dialog class="modal" id="event-1" closedby="any">
+    <h3 class="modal__title">Перший сайт за один день</h3>
+    <p>15 грудня, 12:00–15:00, Київ, КПІ, корпус 18. Разом із викладачем зверстаємо лендинг на HTML і CSS та опублікуємо його на GitHub Pages.</p>
+    <form method="dialog">
+      <button class="btn btn--yellow">Закрити</button>
+    </form>
+  </dialog>
+
+  <dialog class="modal" id="event-2" closedby="any">
+    <h3 class="modal__title">Як стати QA-інженером</h3>
+    <p>22 грудня, 18:00–20:00, онлайн у Zoom. З чого почати в тестуванні і як перейти від ручного тестування до автоматизації.</p>
+    <form method="dialog">
+      <button class="btn btn--yellow">Закрити</button>
+    </form>
+  </dialog>
+
+  <dialog class="modal" id="event-3" closedby="any">
+    <h3 class="modal__title">Адаптивна верстка на Grid і Flexbox</h3>
+    <p>10 січня, 11:00–13:00, онлайн у Google Meet. Робимо сторінку, яка добре виглядає на телефоні, планшеті й ноутбуці.</p>
+    <form method="dialog">
+      <button class="btn btn--yellow">Закрити</button>
+    </form>
+  </dialog>
+
+  <dialog class="modal" id="event-4" closedby="any">
+    <h3 class="modal__title">Зустріч із випускниками</h3>
+    <p>24 січня, 16:00–18:00, Київ, КПІ, корпус 18. Випускники розкажуть, як знайшли першу роботу в IT.</p>
+    <form method="dialog">
+      <button class="btn btn--yellow">Закрити</button>
+    </form>
+  </dialog>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
